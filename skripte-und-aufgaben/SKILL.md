@@ -76,6 +76,7 @@ Siehe `aufgabensammlung-leitfaden.md` (Raw-URL oben):
 ### Schritt 6: Kompilieren und prüfen
 - pdflatex zwei Durchläufe (für Inhaltsverzeichnis und Querverweise)
 - Bei chemfig/mhchem-Problemen ggf. `texlive-plain-generic` (für simplekv) und `texlive-lang-german` nachinstallieren
+- chemfig-Einstellungen nur mit `\setchemfig{atom sep=..., bond offset=..., double bond sep=...}` vornehmen (die alten Befehle `\setatomsep` usw. existieren nicht mehr)
 - XeLaTeX nur einsetzen, wenn explizit `fontspec` oder Spezialschriften gebraucht werden
 - Bei Fehlern: kurzen Auszug aus dem `.log` zeigen und gezielt fixen, nicht das ganze Dokument neu generieren
 
