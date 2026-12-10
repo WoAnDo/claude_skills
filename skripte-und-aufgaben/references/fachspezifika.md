@@ -72,9 +72,9 @@
 ```latex
 \usepackage[version=4]{mhchem}       % Reaktionsgleichungen: \ce{H2O}, \ce{CH3-CH2-OH}
 \usepackage{chemfig}                 % Strukturformeln
-\setatomsep{1.8em}
-\setbondoffset{1pt}
-\setdoublesep{0.45ex}
+\setchemfig{atom sep=1.8em, bond offset=1pt, double bond sep=0.45ex}
+% Hinweis: Die alten Befehle \setatomsep, \setbondoffset, \setdoublesep
+% gibt es ab chemfig 1.5 nicht mehr (Fehler "Undefined control sequence").
 % Optional:
 % \usepackage{chemmacros}
 ```

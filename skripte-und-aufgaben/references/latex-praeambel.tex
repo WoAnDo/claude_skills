@@ -35,13 +35,6 @@
 \usepackage{array,booktabs,longtable,tabularx,multicol}
 \usepackage{ragged2e}
 \usepackage{fancyhdr}
-\usepackage{hyperref}
-\hypersetup{
-  colorlinks = true,
-  linkcolor  = mainblue,
-  urlcolor   = mainblue,
-  citecolor  = mainblue,
-}
 
 % --- Grafik ---------------------------------------------------------
 \usepackage{tikz}
@@ -56,9 +49,9 @@
 % --- Chemie (nur einbinden, wenn benötigt) --------------------------
 % \usepackage[version=4]{mhchem}     % Reaktionsgleichungen: \ce{H2O}
 % \usepackage{chemfig}               % Strukturformeln
-% \setatomsep{1.8em}
-% \setbondoffset{1pt}
-% \setdoublesep{0.45ex}
+% \setchemfig{atom sep=1.8em, bond offset=1pt, double bond sep=0.45ex}
+%   (aktuelle chemfig-Syntax; \setatomsep, \setbondoffset, \setdoublesep
+%    existieren in chemfig >= 1.5 nicht mehr)
 
 % =====================================================================
 %  Farbschema (Kleeblatt-Konvention für Skripte)
@@ -74,6 +67,15 @@
 \definecolor{tipppurple} {RGB}{120, 40,140}  % Klausurtipps
 \definecolor{lighgray}   {RGB}{245,245,245}
 
+% --- Hyperlinks (erst NACH den Farbdefinitionen, da mainblue verwendet wird)
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks = true,
+  linkcolor  = mainblue,
+  urlcolor   = mainblue,
+  citecolor  = mainblue,
+}
+
 % =====================================================================
 %  Boxen-Umgebungen (tcolorbox)
 % =====================================================================
@@ -85,7 +87,7 @@
   enhanced, breakable,
   colback=mainblue!7, colframe=mainblue,
   fonttitle=\bfseries,
-  title=#1,
+  title={#1},   % geschweifte Klammern: Titel mit = oder , zulässig
   attach boxed title to top left={yshift=-2mm,xshift=4mm},
   boxed title style={colback=mainblue,colframe=mainblue},
   arc=2pt, top=3mm, bottom=2mm
@@ -96,7 +98,7 @@
   enhanced, breakable,
   colback=exgreen!7, colframe=exgreen,
   fonttitle=\bfseries,
-  title=#1,
+  title={#1},   % geschweifte Klammern: Titel mit = oder , zulässig
   attach boxed title to top left={yshift=-2mm,xshift=4mm},
   boxed title style={colback=exgreen,colframe=exgreen},
   arc=2pt, top=3mm, bottom=2mm
@@ -107,7 +109,7 @@
   enhanced, breakable,
   colback=aufgorange!8, colframe=aufgorange,
   fonttitle=\bfseries,
-  title=#1,
+  title={#1},   % geschweifte Klammern: Titel mit = oder , zulässig
   attach boxed title to top left={yshift=-2mm,xshift=4mm},
   boxed title style={colback=aufgorange,colframe=aufgorange},
   arc=2pt, top=3mm, bottom=2mm
@@ -118,7 +120,7 @@
   enhanced, breakable,
   colback=lighgray, colframe=loesgray,
   fonttitle=\bfseries,
-  title=#1,
+  title={#1},   % geschweifte Klammern: Titel mit = oder , zulässig
   attach boxed title to top left={yshift=-2mm,xshift=4mm},
   boxed title style={colback=loesgray,colframe=loesgray},
   arc=2pt, top=3mm, bottom=2mm
@@ -129,7 +131,7 @@
   enhanced, breakable,
   colback=hinwyellow!10, colframe=hinwyellow,
   fonttitle=\bfseries,
-  title=#1,
+  title={#1},   % geschweifte Klammern: Titel mit = oder , zulässig
   attach boxed title to top left={yshift=-2mm,xshift=4mm},
   boxed title style={colback=hinwyellow,colframe=hinwyellow},
   arc=2pt, top=3mm, bottom=2mm
@@ -140,7 +142,7 @@
   enhanced, breakable,
   colback=stolperred!8, colframe=stolperred,
   fonttitle=\bfseries\color{white},
-  title=#1,
+  title={#1},   % geschweifte Klammern: Titel mit = oder , zulässig
   attach boxed title to top left={yshift=-2mm,xshift=4mm},
   boxed title style={colback=stolperred,colframe=stolperred},
   arc=2pt, top=3mm, bottom=2mm
@@ -151,7 +153,7 @@
   enhanced, breakable,
   colback=tipppurple!8, colframe=tipppurple,
   fonttitle=\bfseries\color{white},
-  title=#1,
+  title={#1},   % geschweifte Klammern: Titel mit = oder , zulässig
   attach boxed title to top left={yshift=-2mm,xshift=4mm},
   boxed title style={colback=tipppurple,colframe=tipppurple},
   arc=2pt, top=3mm, bottom=2mm
